@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PlantGuard_proyecto.Views.ResultadoIdentificacionPage"
+             Title="Resultado"
+             BackgroundColor="#F6F8F5">
+    <VerticalStackLayout Padding="20,24" Spacing="14" VerticalOptions="Center">
+        <Label Text="Identificación guiada" FontSize="22" FontAttributes="Bold" TextColor="#26392E" HorizontalTextAlignment="Center" />
+        <Label Text="Compara tu foto con las especies del catálogo." FontSize="14" TextColor="#718075" HorizontalTextAlignment="Center" />
+        <Button Text="Ir a identificar" Clicked="VolverAIdentificarClicked" BackgroundColor="#397A57" TextColor="White" CornerRadius="8" HeightRequest="48" />
+    </VerticalStackLayout>
+</ContentPage>
