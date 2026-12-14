@@ -2,7 +2,7 @@
 -- 1. Habilita Vault, pg_cron y pg_net en Supabase.
 -- 2. En Vault guarda:
 --    - mi_jardin_supabase_url: https://<project-ref>.supabase.co
---    - mi_jardin_push_api_key: valor de la Secret key llamada "mi_api_push"
+--    - mi_jardin_push_api_key: valor de la Secret key llamada "mi_jardin_push_api_key"
 -- No guardes las claves directamente en este archivo.
 
 create extension if not exists pg_cron;

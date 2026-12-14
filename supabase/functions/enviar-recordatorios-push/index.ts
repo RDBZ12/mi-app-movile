@@ -14,7 +14,7 @@ const vapidSubject = requiredEnv('VAPID_SUBJECT');
 webpush.setVapidDetails(vapidSubject, vapidPublicKey, vapidPrivateKey);
 
 export default {
-  fetch: withSupabase({ auth: 'secret:mi_api_push' }, async (request, { supabaseAdmin }) => {
+  fetch: withSupabase({ auth: 'secret:mi_jardin_push_api_key' }, async (request, { supabaseAdmin }) => {
     if (request.method !== 'POST') {
       return new Response('Method not allowed', { status: 405, headers: { Allow: 'POST' } });
     }
